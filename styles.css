@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #d8d1ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+html, body {
+  height: 100%;
+}
+
+#title {
+  text-align: center;
+  color: #0F0064;
+  font-size: 2.3rem;
+}
+
+#text-input {
+  width: 20rem;
+  height: 8rem;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 2px solid #0F0064;
+  border-radius: 10px;
+}
+
+#char-count {
+  font-size: 1.1rem;
+  color: rgb(67, 67, 67);
+  font-weight: bold;
+}
+
+@media only screen and (max-width: 768px) {
+  #title {
+    font-size: 1.5rem;
+  }
+  #text-input {
+    width: 14rem;
+  }
+  #char-count {
+    font-size: 1rem;
+  }
+}
